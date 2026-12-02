@@ -19,6 +19,7 @@ gettext.install("lightdm-settings", "/usr/share/locale")
 CONF_PATH = "/etc/lightdm/slick-greeter.conf"
 LIGHTDM_CONF_PATH = "/etc/lightdm/lightdm.conf"
 LIGHTDM_GROUP_NAMES = ["SeatDefaults", "Seat:*"]
+STRFTIME_HELP_URL = "https://cinnamon-spices.linuxmint.com/strftime.php"
 
 class Application(Gtk.Application):
     ''' Create the UI '''
@@ -307,7 +308,7 @@ class Application(Gtk.Application):
         box.pack_end(entry, False, False, 0)
 
         row  = SettingsRow(Gtk.Label(label=_("Clock format")), box)
-        row.set_tooltip_text(_("See https://www.foragoodstrftime.com for more information on formatting."))
+        row.set_tooltip_text(_("See %s for more information on formatting.") % STRFTIME_HELP_URL)
         section.add_row(row)
 
         clock_switch.bind_property("active", row, "sensitive", GObject.BindingFlags.DEFAULT | GObject.BindingFlags.SYNC_CREATE)
