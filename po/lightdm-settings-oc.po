@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2023-11-28 17:06+0000\n"
-"PO-Revision-Date: 2023-12-15 10:51+0000\n"
+"PO-Revision-Date: 2026-12-03 09:45+0000\n"
 "Last-Translator: Quentin PAGÈS <Unknown>\n"
 "Language-Team: Occitan (post 1500) <oc@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:59+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:47+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 "Language: oc\n"
 
 #: usr/lib/lightdm-settings/lightdm-settings:36
@@ -66,8 +66,8 @@ msgid ""
 "Note: Don't select a background from your home directory if it's encrypted "
 "or if its permissions are restricted."
 msgstr ""
-"Nòta : seleccionetz pas un rèireplan del repertòri personal s’es chifrat o "
-"se sas autorizacions son limitadas."
+"Nòta : seleccionetz pas un rèireplan del dossièr personal s’es chifrat o se "
+"sas autorizacions son limitadas."
 
 #: usr/lib/lightdm-settings/lightdm-settings:142
 #: usr/lib/lightdm-settings/lightdm-settings:143
@@ -80,7 +80,7 @@ msgstr "Estirar lo rèireplan sus mantun monitor"
 
 #: usr/lib/lightdm-settings/lightdm-settings:151
 msgid "Draw user backgrounds"
-msgstr "Dessenhar rèireplans de utilizaire"
+msgstr "Dessenhar rèireplans de l’utilizaire"
 
 #: usr/lib/lightdm-settings/lightdm-settings:152
 msgid "When a user is selected, show that user's background."
@@ -125,7 +125,7 @@ msgstr "Imatges opcionales"
 
 #: usr/lib/lightdm-settings/lightdm-settings:179
 msgid "Other monitors"
-msgstr "Autres monitores"
+msgstr "Autres monitors"
 
 #: usr/lib/lightdm-settings/lightdm-settings:180
 msgid ""
@@ -169,7 +169,7 @@ msgstr "Amagar la lista d’utilizaires"
 
 #: usr/lib/lightdm-settings/lightdm-settings:201
 msgid "Hide the list of users in the login window."
-msgstr "Amagar la lista d’utilizaire dins la fenèstra de connexion."
+msgstr "Amagar la lista d’utilizaires dins la fenèstra de connexion."
 
 #: usr/lib/lightdm-settings/lightdm-settings:205
 msgid "Guest sessions"
@@ -199,8 +199,8 @@ msgstr "Nom d'utilizaire"
 msgid ""
 "Warning: Automatic login will fail if the user's home directory is encrypted."
 msgstr ""
-"Avertiment : la connexion automatica capitarà pas se lo repertòri personal "
-"de l’utilizaire es chifrat."
+"Avertiment : la connexion automatica capitarà pas se lo dossièr personal de "
+"l’utilizaire es chifrat."
 
 #: usr/lib/lightdm-settings/lightdm-settings:219
 msgid "Delay before connection (in seconds)"
@@ -233,7 +233,7 @@ msgstr "Activar pavat numeric"
 
 #: usr/lib/lightdm-settings/lightdm-settings:237
 msgid "Please install numlockx to use this option."
-msgstr "Volgatz utilizar numlockx per utilizar aquesta opcion."
+msgstr "Volgatz installar numlockx per utilizar aquesta opcion."
 
 #: usr/lib/lightdm-settings/lightdm-settings:239
 msgid "Activate numlock in the login window."
@@ -275,7 +275,7 @@ msgstr ""
 
 #: usr/lib/lightdm-settings/lightdm-settings:257
 msgid "Panel indicators"
-msgstr "Indifcators del panèl"
+msgstr "Indicadors del panèl"
 
 #: usr/lib/lightdm-settings/lightdm-settings:259
 msgid "Hostname"
@@ -303,7 +303,7 @@ msgstr "Energia batariá"
 
 #: usr/lib/lightdm-settings/lightdm-settings:280
 msgid "On laptops, show the battery power in the panel."
-msgstr "Suls portables, aficha la carga de la batariá pel panèl."
+msgstr "Suls portables, afichar la carga de la batariá pel panèl."
 
 #: usr/lib/lightdm-settings/lightdm-settings:283
 msgid "Keyboard layout"
