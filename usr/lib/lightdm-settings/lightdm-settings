@@ -213,6 +213,11 @@ class Application(Gtk.Application):
             row.set_tooltip_text(_("Allow guests to use the computer without a password. A temporary guest account is created automatically when they log in."))
             section.add_row(row)
 
+            value = self.get_lightdm_config ("autologin-guest", True)
+            row = SettingsRow(Gtk.Label(label=_("Automatically login guest session") + " *"), LightDMSwitch(lightdm_keyfile, "autologin-guest", value))
+            row.set_tooltip_text(_("Automatically log into a guest account when the computer starts."))
+            section.add_row(row)
+
         section = page.add_section(_("Automatic login"))
 
         value = self.get_lightdm_config ("autologin-user", "")
@@ -223,6 +228,7 @@ class Application(Gtk.Application):
         value = self.get_lightdm_config ("autologin-user-timeout", "")
         row  = SettingsRow(Gtk.Label(label=_("Delay before connection (in seconds)") + " *"), LightDMEntry(lightdm_keyfile, "autologin-user-timeout", value))
         row.set_tooltip_text(_("If this option is set the login screen will be shown for this many seconds before the automatic login occurs. Any user activity will cancel the countdown."))
+        row.set_active(False)
         section.add_row(row)
 
         description = Gtk.Label(label="* " + _("These settings require a computer reboot to take effect."))
