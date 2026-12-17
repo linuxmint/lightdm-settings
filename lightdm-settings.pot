@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-11-28 17:06+0000\n"
+"POT-Creation-Date: 2026-12-17 02:56+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -314,7 +314,7 @@ msgstr ""
 
 #: usr/lib/lightdm-settings/lightdm-settings:304
 msgid ""
-"See https://www.foragoodstrftime.com for more information on formatting."
+"See %s for more information on formatting."
 msgstr ""
 
 #: usr/lib/lightdm-settings/SettingsWidgets.py:235
